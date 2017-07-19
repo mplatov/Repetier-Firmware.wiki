@@ -1,4 +1,4 @@
-Example of start G-code script:
+Example of start G-code script for Slic3r:
 
     M80; enable ATX power
     G28 ; home all axes
